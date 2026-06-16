@@ -1,0 +1,19 @@
+{
+  "name": "ai-study-planner",
+  "version": "1.0.0",
+  "description": "A premium, responsive AI Study Planner web application featuring task manager CRUD, AI schedule generator, and AI Chat Coach.",
+  "main": "app.js",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000"
+  },
+  "keywords": [
+    "study",
+    "planner",
+    "ai",
+    "education",
+    "pomodoro",
+    "feynman"
+  ],
+  "author": "Antigravity Pair Programmer",
+  "license": "MIT"
+}
